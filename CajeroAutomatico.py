@@ -3,14 +3,14 @@
 # Autor:Mia Alexa Calderon Gutierrez   .3 de  secunadaria
 # ===========================================
 
-saldo = 20000
-pin_correcto = "9012"
+saldo = 6900
+pin_correcto = "3456"
 
 print("===================================")
-print("     CAJERO BANCO INTERBANK")
+print("     CAJERO DEL BANCO BBVA")
 print("===================================")
 
-pin = input("Ingresar  PIN: ")
+pin = input(" por favor Ingrese su   PIN: ")
 
 if pin == pin_correcto:
 
